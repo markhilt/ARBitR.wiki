@@ -1,4 +1,4 @@
-#AnVIL: assembly improvement using linked reads
+# AnVIL: assembly improvement using linked reads
 
 This page described AnVIL parameters in detail.
 
@@ -51,9 +51,9 @@ optional arguments:
 ```
 The primary parameters to consider for optimizing the scaffolding performed by AnVIL are barcode collection parameters.
 
-**--region_size** determines the size of the regions on contig starts and ends to collect barcodes from. Draft assemblies created from long reads can allow for longer --region_size than short read assemblies. The important thing is to use a --region_size which exceeds the repetitive ends of contigs where no good read mappings are found. This region is dependent on the read length that created the draft assembly.
-**--molecule_size** determines the minimum length of long contigs. Contigs shorter than this parameter and sorted into the short contigs, and will be attempted to be placed into contigs during the junction filling step. This parameter needs to be longer than --region_size.
-**--barcode_fraction** is a hard limit for the minimum fraction of shared barcodes. Usually does not need to be changed.
-**--barcode_factor** is the factor for determining couples of contig ends with a significant fraction of shared barcodes. Higher values are more stringent.
-**--mapq** is the minimum mapping quality allowed for reads to collect barcodes from. Lower --mapq is less stringent and can be used if very few links are found by AnVIL (this can be checked in the .gfa output file).
-**--bc_quantity** is the minimum number of reads in a region that support a barcode. Barcodes with lower support are not used. Higher number is more stringent, and this parameter is dependent on the Chromium sequencing.
+* **--region_size** determines the size of the regions on contig starts and ends to collect barcodes from. Draft assemblies created from long reads can allow for longer --region_size than short read assemblies. The important thing is to use a --region_size which exceeds the repetitive ends of contigs where no good read mappings are found. This region is dependent on the read length that created the draft assembly.
+* **--molecule_size** determines the minimum length of long contigs. Contigs shorter than this parameter and sorted into the short contigs, and will be attempted to be placed into contigs during the junction filling step. This parameter needs to be longer than --region_size.
+* **--barcode_fraction** is a hard limit for the minimum fraction of shared barcodes. Usually does not need to be changed.
+* **--barcode_factor** is the factor for determining couples of contig ends with a significant fraction of shared barcodes. Higher values are more stringent.
+* **--mapq** is the minimum mapping quality allowed for reads to collect barcodes from. Lower --mapq is less stringent and can be used if very few links are found by AnVIL (this can be checked in the .gfa output file).
+* **--bc_quantity** is the minimum number of reads in a region that support a barcode. Barcodes with lower support are not used. Higher number is more stringent, and this parameter is dependent on the Chromium sequencing.
