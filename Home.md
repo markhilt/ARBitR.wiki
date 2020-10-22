@@ -5,7 +5,7 @@ This page described ARBitR parameters in detail.
 ```
 usage: arbitr.py [-h] [-v] [-i INPUT_FASTA] [-s REGION_SIZE] [-m MOLECULE_SIZE]
                 [-F BARCODE_FRACTION] [-f BARCODE_FACTOR] [-q MAPQ]
-                [-Q SHORT_MAPQ] [-B SHORT_BC_QUANT] [-c COVERAGE] [-g GAPSIZE]
+                [-Q SHORT_MAPQ] [-B SHORT_BC_QUANT] [-c COVERAGE]
                 [-b BC_QUANTITY] [-o OUTPUT]
                 input_bam
 
