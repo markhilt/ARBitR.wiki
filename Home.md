@@ -42,8 +42,6 @@ optional arguments:
                         Minimum number of reads per barcode. [2]
   -c COVERAGE, --coverage COVERAGE
                         Coverage cutoff for trimming contig ends. [20]
-  -g GAPSIZE, --gapsize GAPSIZE
-                        Gapsize for building scaffolds. [100]
   -b BC_QUANTITY, --bc_quantity BC_QUANTITY
                         Minimum number of reads per barcode. [3]
   -o OUTPUT, --output OUTPUT
